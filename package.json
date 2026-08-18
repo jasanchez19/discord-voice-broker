@@ -11,7 +11,7 @@
     "start": "node src/index.js",
     "start:env": "node --env-file=.env src/index.js",
     "smoke-test": "node scripts/smoke-test.js",
-    "test": "node --test"
+    "test": "node --test test/*.test.js"
   },
   "engines": {
     "node": ">=22"
